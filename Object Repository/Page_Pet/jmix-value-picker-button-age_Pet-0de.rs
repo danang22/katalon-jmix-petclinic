@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>jmix-value-picker-button-age_Pet-0de</name>
+   <tag></tag>
+   <elementGuidId>2fa3f712-8879-4728-99c2-84908ad817d5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//jmix-value-picker[@id='ownerField']/div/jmix-value-picker-button</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#ownerField > div > jmix-value-picker-button[title=&quot;Open a lookup view to select a related entity&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>jmix-value-picker-button</value>
+      <webElementGuid>5a5fd5ab-fe41-482c-993b-52ab40e6e58a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Open a lookup view to select a related entity</value>
+      <webElementGuid>1545d043-20f7-4713-93ea-23c6e2d0e10e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Open a lookup view to select a related entity</value>
+      <webElementGuid>42f09ffa-0ce9-4704-b3e1-94457f664ea5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>fb99e692-6836-4526-b9b9-8e7acf9269f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>f0a253a6-3288-4461-b8ab-38cbd431d798</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;ownerField&quot;)/div[1]/jmix-value-picker-button[1]</value>
+      <webElementGuid>945941a1-8ed2-4d8b-a8f5-d5d7eafc04dd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//jmix-value-picker[@id='ownerField']/div/jmix-value-picker-button</value>
+      <webElementGuid>329f2917-1f06-4348-89df-36d17d2d7eba</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Type'])[1]/following::jmix-value-picker-button[1]</value>
+      <webElementGuid>1efd0704-bae3-4a46-8d69-4aec72839972</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Birthdate'])[1]/following::jmix-value-picker-button[3]</value>
+      <webElementGuid>05a79d89-c1bc-427a-b8c8-a590e913a87d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Owner'])[1]/preceding::jmix-value-picker-button[2]</value>
+      <webElementGuid>c39f7863-7853-4181-9963-5af1503add9d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OK'])[1]/preceding::jmix-value-picker-button[2]</value>
+      <webElementGuid>3db501b6-f926-43f7-9660-14e19b1f04ef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//jmix-value-picker/div/jmix-value-picker-button</value>
+      <webElementGuid>d7ec2270-9530-43b7-b358-a47b9beba8a5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//jmix-value-picker-button[@title = 'Open a lookup view to select a related entity']</value>
+      <webElementGuid>73c50bab-c15b-4929-be0e-1ffeb3de4311</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

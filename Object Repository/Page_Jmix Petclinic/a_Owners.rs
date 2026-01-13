@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Owners</name>
+   <tag></tag>
+   <elementGuidId>5bf51ed3-f263-4d24-825a-39b440b3f0d3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='content-vaadin-details-17']/ul/li[2]/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>li:nth-of-type(2) > a.jmix-menu-item-link.flex</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>d39d681c-b858-4499-82d3-d559c92ad86e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>jmix-menu-item-link flex</value>
+      <webElementGuid>365082e0-65fd-45d2-b6e3-a83eb0c6355e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>owners</value>
+      <webElementGuid>f7e79da0-98c8-485f-ba32-c3ee2fbfc767</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Owners</value>
+      <webElementGuid>c5dba11d-451c-42cb-9df2-a2bdb9d07587</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;content-vaadin-details-17&quot;)/ul[@class=&quot;menubar-list list-none m-0 p-0&quot;]/li[2]/a[@class=&quot;jmix-menu-item-link flex&quot;]</value>
+      <webElementGuid>a37d02a4-2e0d-4fb1-8f82-70d4836b8073</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='content-vaadin-details-17']/ul/li[2]/a</value>
+      <webElementGuid>2569f8c8-581b-4fc0-8dc8-5a4f76fa06cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pets'])[1]/following::a[1]</value>
+      <webElementGuid>804eded2-a322-4e70-ba6a-79be299aceb5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='My Visits'])[1]/following::a[2]</value>
+      <webElementGuid>cde6699c-dd10-4752-a5c7-d599c7cae269</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Visits'])[1]/preceding::a[1]</value>
+      <webElementGuid>b48cd76c-d189-4b4a-8b16-91669d1ed9a2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'owners')]</value>
+      <webElementGuid>ef138a04-6ee3-4051-893a-d14609890647</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[2]/a</value>
+      <webElementGuid>6225b8c2-47e5-468d-85e6-8bff9bae32f6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'owners' and (text() = 'Owners' or . = 'Owners')]</value>
+      <webElementGuid>ad473855-035a-4af1-9d50-80d30026f971</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

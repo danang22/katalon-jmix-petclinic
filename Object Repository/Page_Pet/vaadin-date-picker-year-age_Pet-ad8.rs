@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>vaadin-date-picker-year-age_Pet-ad8</name>
+   <tag></tag>
+   <elementGuidId>17467d57-40c2-442b-b326-0bdc0f8f148c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//vaadin-date-picker-overlay[@id='overlay']/vaadin-date-picker-overlay-content/vaadin-date-picker-year-scroller/div[11]/vaadin-date-picker-year</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-of-type(11) > vaadin-date-picker-year</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>vaadin-date-picker-year</value>
+      <webElementGuid>2c383c16-68fc-4038-b4e9-a0e0b7f9ba3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;overlay&quot;)/vaadin-date-picker-overlay-content[@class=&quot;animate&quot;]/vaadin-date-picker-year-scroller[1]/div[11]/vaadin-date-picker-year[1]</value>
+      <webElementGuid>eb95d7ce-f299-40ea-9943-18db3849ca29</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//vaadin-date-picker-overlay[@id='overlay']/vaadin-date-picker-overlay-content/vaadin-date-picker-year-scroller/div[11]/vaadin-date-picker-year</value>
+      <webElementGuid>fe753038-e0b6-4f19-b85d-77f5943f97d0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[11]/vaadin-date-picker-year</value>
+      <webElementGuid>1c3c2d75-e86d-4ae6-b9de-e44aeb24cdd1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

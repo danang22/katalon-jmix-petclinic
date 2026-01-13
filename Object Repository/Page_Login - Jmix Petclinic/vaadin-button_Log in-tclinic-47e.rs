@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>vaadin-button_Log in-tclinic-47e</name>
+   <tag></tag>
+   <elementGuidId>10eb81dd-a10a-4371-b8f9-6cbcbc60e2fe</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//vaadin-login-form-wrapper[@id='vaadinLoginFormWrapper']/vaadin-button</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>vaadin-button</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>vaadin-button</value>
+      <webElementGuid>d242245c-488d-4e16-92f6-d982f354fffc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>slot</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>7a3772d1-9af6-42f3-b45a-fa7fc1e41f60</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>theme</name>
+      <type>Main</type>
+      <value>primary contained submit</value>
+      <webElementGuid>9f042fd8-639f-4e90-83d6-99325193f0de</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>5f244c92-bc68-4f4a-a3de-05962c1dc6c1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>7deedfea-7bf8-49ef-965a-ec831146ca59</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    Log in
+                </value>
+      <webElementGuid>d2bfb220-022d-4cb8-9c61-1eb7596fa5b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;vaadinLoginFormWrapper&quot;)/vaadin-button[1]</value>
+      <webElementGuid>f2853521-ea8a-4962-852e-7e90a6e77289</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//vaadin-login-form-wrapper[@id='vaadinLoginFormWrapper']/vaadin-button</value>
+      <webElementGuid>27b6c5d6-aa4b-42b6-8a1d-79d3965b1b7f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='English'])[1]/following::vaadin-button[1]</value>
+      <webElementGuid>c7f54045-6195-4023-9eb4-f67886e641c2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Remember me'])[1]/following::vaadin-button[1]</value>
+      <webElementGuid>acd36de1-341c-4786-b473-76c258b22a40</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Forgot password'])[1]/preceding::vaadin-button[1]</value>
+      <webElementGuid>4bc54da9-b3a7-4b61-8c1d-4348c85fd04e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Usage scenarios'])[1]/preceding::vaadin-button[2]</value>
+      <webElementGuid>1351f9e3-f14b-4861-9f2a-1e17ababb8a8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Log in']/parent::*</value>
+      <webElementGuid>4323bb74-7280-47bd-95b5-ad65826e4570</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//vaadin-button</value>
+      <webElementGuid>30fc3012-fc3e-41b5-8083-85d5290ba035</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//vaadin-button[(text() = '
+                    Log in
+                ' or . = '
+                    Log in
+                ')]</value>
+      <webElementGuid>9c701d5d-050c-472d-ad3b-4bd924d7b2b9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

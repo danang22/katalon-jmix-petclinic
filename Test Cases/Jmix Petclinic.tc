@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Jmix Petclinic</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e7f3ef19-40d9-4a90-aae1-65516f3b7ad5</testCaseGuid>
+</TestCaseEntity>

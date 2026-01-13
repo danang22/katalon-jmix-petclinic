@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>path-ets-dd1-fbe</name>
+   <tag></tag>
+   <elementGuidId>4c47ea0d-8765-4103-a9c3-8d3d3e8c7f37</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//g[@id='svg-group']/g/path</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>svg > #svg-group > g > path</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>path</value>
+      <webElementGuid>7b7149f8-0e35-4d3a-ad0e-62c97b09c325</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>d</name>
+      <type>Main</type>
+      <value>M9 4v-3h-9v14h9v-3h-1v2h-7v-12h7v2z</value>
+      <webElementGuid>5c8b640f-6509-472e-a0f2-97297e338518</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/svg[1]/g[@id=&quot;svg-group&quot;]/g[1]/path[1]</value>
+      <webElementGuid>21390960-c1d0-4e10-97b9-0ec8a99de86a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Page_Pets/vaadin-icon-ge_Pets-dd1</value>
+      <webElementGuid>a060e891-3588-42f8-80e5-14074f2d90f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element_is_shadow_root</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>2d7df57f-6718-4cf5-9d38-dc8a08b7400b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//g[@id='svg-group']/g/path</value>
+      <webElementGuid>77817c2c-1f9c-4895-9b0d-78511d283f3e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

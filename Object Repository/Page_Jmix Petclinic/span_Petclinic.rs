@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Petclinic</name>
+   <tag></tag>
+   <elementGuidId>85aa130e-7e48-4894-b33c-c3ef4dc2dbca</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//vaadin-details-summary[@id='summary-vaadin-details-18']/div/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.menubar-summary.text-s</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>ea95aff5-16a3-4939-925f-e9de0d05b2fd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>menubar-summary text-s</value>
+      <webElementGuid>fb7f2bef-3175-4fd6-8d07-5abf56c5087a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Petclinic</value>
+      <webElementGuid>879ea845-7b27-43ac-83b1-7595f39d8063</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;summary-vaadin-details-18&quot;)/div[@class=&quot;jmix-menubar-summary-icon-container&quot;]/span[@class=&quot;menubar-summary text-s&quot;]</value>
+      <webElementGuid>a445932d-cc9d-4487-aab2-26a327bb328e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//vaadin-details-summary[@id='summary-vaadin-details-18']/div/span</value>
+      <webElementGuid>6b6d5876-fe2e-459e-8cad-3d6a2d279a10</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Visits'])[1]/following::span[1]</value>
+      <webElementGuid>a85bb024-3e4e-47f7-940e-d32e5d008fbb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Owners'])[1]/following::span[2]</value>
+      <webElementGuid>9d9b33c0-9f8c-4899-a98b-8626a2681eea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Specialties'])[1]/preceding::span[1]</value>
+      <webElementGuid>541058b4-1f61-47e0-b64b-4591880ad391</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Veterinarians'])[1]/preceding::span[2]</value>
+      <webElementGuid>c3f962de-15fe-4a94-92d6-41ccdeda5c0a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Petclinic']/parent::*</value>
+      <webElementGuid>14df7a25-b8d2-42b1-884d-160aaba712db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/span</value>
+      <webElementGuid>f4edc419-f1bf-427b-8303-ea130a50a495</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Petclinic' or . = 'Petclinic')]</value>
+      <webElementGuid>78003003-c064-4ea3-ad57-b0cdd957d25d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>vaadin-month-calendar-age_Pet-6b4</name>
+   <tag></tag>
+   <elementGuidId>8c4b92f6-05c9-40fc-a8d8-b846f5b05dc8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//vaadin-date-picker-overlay[@id='overlay']/vaadin-date-picker-overlay-content/vaadin-date-picker-month-scroller/div[4]/vaadin-month-calendar</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-of-type(4) > vaadin-month-calendar</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>vaadin-month-calendar</value>
+      <webElementGuid>c6e7eda1-704b-4195-b013-6bd30567fd34</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;overlay&quot;)/vaadin-date-picker-overlay-content[@class=&quot;animate&quot;]/vaadin-date-picker-month-scroller[1]/div[4]/vaadin-month-calendar[1]</value>
+      <webElementGuid>e2a6b0d7-eb18-4092-9e93-b29d59bbe42a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//vaadin-date-picker-overlay[@id='overlay']/vaadin-date-picker-overlay-content/vaadin-date-picker-month-scroller/div[4]/vaadin-month-calendar</value>
+      <webElementGuid>bbef9984-c982-4721-a140-a7f4eb65ecbc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/vaadin-month-calendar</value>
+      <webElementGuid>92fe7b0c-aae4-40f0-8650-6023a5aa46a8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

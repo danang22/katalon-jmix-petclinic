@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+
+# Build & output
+bin/
+build/
+output/
+Reports/
+Libs/
+
+# Cache
+.cache/
+
+# Katalon runtime
+settings/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep empty output folder
+!output/.gitkeep
